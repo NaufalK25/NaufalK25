@@ -9,20 +9,20 @@
   </style>
   <rect x="0.5" y="0.5" width="798" height="379" rx="10" class="card"/>
   <text x="30" y="30" class="title">Muhammad Naufal Kateni's GitLab Stats</text>
-  <text x="769" y="30" class="label" text-anchor="end">Projects: 38</text>
+  <text x="769" y="30" class="label" text-anchor="end">Projects: 39</text>
   <text x="30" y="64" class="section-title">Top Languages</text>
     <text x="30" y="84" class="label">TypeScript</text>
     <rect x="140" y="73" width="649" height="12" rx="4" fill="#21262d"/>
-    <rect x="140" y="73" width="493.9" height="12" rx="4" fill="#3572A5"/>
-    <text x="769" y="84" class="value" text-anchor="end">76.1%</text>
+    <rect x="140" y="73" width="501.7" height="12" rx="4" fill="#3572A5"/>
+    <text x="769" y="84" class="value" text-anchor="end">77.3%</text>
     <text x="30" y="110" class="label">Go</text>
     <rect x="140" y="99" width="649" height="12" rx="4" fill="#21262d"/>
     <rect x="140" y="99" width="71.4" height="12" rx="4" fill="#f1e05a"/>
     <text x="769" y="110" class="value" text-anchor="end">11.0%</text>
     <text x="30" y="136" class="label">JavaScript</text>
     <rect x="140" y="125" width="649" height="12" rx="4" fill="#21262d"/>
-    <rect x="140" y="125" width="52.6" height="12" rx="4" fill="#e34c26"/>
-    <text x="769" y="136" class="value" text-anchor="end">8.1%</text>
+    <rect x="140" y="125" width="45.4" height="12" rx="4" fill="#e34c26"/>
+    <text x="769" y="136" class="value" text-anchor="end">7.0%</text>
     <text x="30" y="162" class="label">TSX</text>
     <rect x="140" y="151" width="649" height="12" rx="4" fill="#21262d"/>
     <rect x="140" y="151" width="27.9" height="12" rx="4" fill="#563d7c"/>
@@ -33,7 +33,7 @@
     <text x="769" y="188" class="value" text-anchor="end">0.4%</text>
   
     <text x="30" y="238" class="section-title">Recent Contributions</text>
-    <text x="769" y="238" class="label" text-anchor="end">Total: 1009</text>
+    <text x="769" y="238" class="label" text-anchor="end">Total: 1014</text>
     <rect x="30.0" y="254.0" width="11.0" height="11.0" rx="2" fill="#161b22"><title>2025-12-07: 0</title></rect>
     <rect x="30.0" y="268.0" width="11.0" height="11.0" rx="2" fill="#161b22"><title>2025-12-08: 0</title></rect>
     <rect x="30.0" y="282.0" width="11.0" height="11.0" rx="2" fill="#006d32"><title>2025-12-09: 11</title></rect>
@@ -400,5 +400,6 @@
     <rect x="744.0" y="338.0" width="11.0" height="11.0" rx="2" fill="#0e4429"><title>2026-12-05: 7</title></rect>
     <rect x="758.0" y="254.0" width="11.0" height="11.0" rx="2" fill="#161b22"><title>2026-12-06: 0</title></rect>
     <rect x="758.0" y="268.0" width="11.0" height="11.0" rx="2" fill="#0e4429"><title>2026-12-07: 4</title></rect>
-    <rect x="758.0" y="282.0" width="11.0" height="11.0" rx="2" fill="#0e4429"><title>2026-12-08: 2</title></rect>
+    <rect x="758.0" y="282.0" width="11.0" height="11.0" rx="2" fill="#0e4429"><title>2026-12-08: 7</title></rect>
+    <rect x="758.0" y="296.0" width="11.0" height="11.0" rx="2" fill="#161b22"><title>2026-12-09: 0</title></rect>
 </svg>
